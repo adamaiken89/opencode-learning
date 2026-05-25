@@ -1,11 +1,11 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "model": "anthropic/claude-sonnet-4-5",
+  "model": "deepseek/deepseek-chat",
   "default_agent": "build",
   "agent": {
     "build": {
       "mode": "primary",
-      "model": "anthropic/claude-sonnet-4-5",
+      "model": "deepseek/deepseek-chat",
       "permission": {
         "edit": "allow",
         "bash": "allow"
@@ -13,7 +13,6 @@
     },
     "plan": {
       "mode": "primary",
-      "model": "anthropic/claude-haiku-4-5",
       "permission": {
         "edit": "deny",
         "bash": "deny"
@@ -22,7 +21,6 @@
     "code-reviewer": {
       "description": "Reviews code for best practices, security, and performance issues",
       "mode": "subagent",
-      "model": "anthropic/claude-sonnet-4-5",
       "permission": {
         "edit": "deny",
         "bash": "deny"

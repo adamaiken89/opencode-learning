@@ -2,6 +2,10 @@
 
 This repo is a sandbox for learning and experimenting with OpenCode.
 
+## Model
+
+Default model is `deepseek/deepseek-chat`. Run `/connect` in the TUI to add your DeepSeek API key, then run `/models` to select a specific DeepSeek model.
+
 ## Available features
 
 - **Commands**: `/test`, `/review`, `/commit` — run via TUI
